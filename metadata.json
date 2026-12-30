@@ -1,0 +1,6 @@
+{
+  "name": "إدارة علاوة عبدالله الذكية",
+  "description": "إدارة علاوة عبدالله الذكية (AASM) — ALLAOUA ABDALLAH SMART MANAGEMENT: نظام متكامل لتسيير المؤسسات التربوية الجزائرية باللغتين العربية والفرنسية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
